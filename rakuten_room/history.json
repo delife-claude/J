@@ -1,23 +1,5 @@
 [
   {
-    "itemCode": "locondo:13459696",
-    "itemName": "ナイキ NIKE ナイキ スウッシュ クラシック リストバンド 2P WC （ホワイト/ファイヤーレッド）",
-    "shopName": "LOCOMALL(ロコンド公式ストア)",
-    "suggested_at": "2026-10-30T11:27:54.803901+09:00"
-  },
-  {
-    "itemCode": "fst:10020094",
-    "itemName": "≪3ヶ所マーク付き≫mizunoミズノジュニア /メンズ/レディース/ユニセックス 　バレーボール ユニフォーム「半袖ゲームシャツ」 V2MA2112",
-    "shopName": "SportsShopファーストステーション",
-    "suggested_at": "2026-10-30T11:27:54.803901+09:00"
-  },
-  {
-    "itemCode": "sabspo:10000048",
-    "itemName": "バレーボール 練習着 メンズ 半袖 「バレー侍」 Tシャツ ノースアイランド(NORTHISLAND)",
-    "shopName": "SABスポーツ",
-    "suggested_at": "2026-10-30T11:27:54.803901+09:00"
-  },
-  {
     "itemCode": "alpen:10491336",
     "itemName": "最大10％OFFクーポン 【10/30】 ミズノ CYCLONE SPEED 5 Jr. サイクロンスピード 5 Jr. V1GD251058 ジュニア(キッズ・子供) バレーボール シューズ 3E : ホワイト×ブラック MIZUNO",
     "shopName": "アルペン楽天市場店",
@@ -1390,5 +1372,23 @@
     "itemName": "Kammys バレーボール 5号 空気入れ付き 練習用ボール 軽量 初心者用 『初めてに優しい、柔らかい仕様』",
     "shopName": "SIMPS by WANSTE",
     "suggested_at": "2026-12-28T21:53:33.841247+09:00"
+  },
+  {
+    "itemCode": "locondo:13352853",
+    "itemName": "ナイキ NIKE BN4000 スウッシュ クラシック ダブルワイド リストバンド 2P リストバンド （ブラック×ホワイト）",
+    "shopName": "LOCOMALL(ロコンド公式ストア)",
+    "suggested_at": "2026-12-29T13:35:40.287378+09:00"
+  },
+  {
+    "itemCode": "fst:10020094",
+    "itemName": "≪3ヶ所マーク付き≫mizunoミズノジュニア /メンズ/レディース/ユニセックス 　バレーボール ユニフォーム「半袖ゲームシャツ」 V2MA2112",
+    "shopName": "SportsShopファーストステーション",
+    "suggested_at": "2026-12-29T13:35:40.287378+09:00"
+  },
+  {
+    "itemCode": "sabspo:10001225",
+    "itemName": "バレー 半袖Tシャツ メンズ 吸汗速乾 ドライ 軽量 柔らかい シルキータッチ 部活 練習着 バレーボール 「オニギリ」 ノースアイランド NORTHISLAND ワンポイント",
+    "shopName": "SABスポーツ",
+    "suggested_at": "2026-12-29T13:35:40.287378+09:00"
   }
 ]
